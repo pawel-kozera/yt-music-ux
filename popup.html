@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YT Music UX</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="preferences.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header><img src="icons/icon48.png" alt="" width="36" height="36"><h1>YT Music UX</h1></header>
+  <fieldset disabled>
+    <legend>Features</legend>
+    <label>
+      <span><strong>Replace Home</strong><small>Show playlists, releases, podcasts and music in a simpler Home.</small></span>
+      <input type="checkbox" role="switch" name="alternativeHome" aria-label="Replace Home">
+    </label>
+    <label>
+      <span><strong>Releases</strong><small>Show the release feed in YouTube Music.</small></span>
+      <input type="checkbox" role="switch" name="followedReleases" aria-label="Releases">
+    </label>
+    <label class="sub">
+      <span><strong>Automatic refresh</strong><small>Refresh in the background while YouTube Music is open.</small></span>
+      <input type="checkbox" role="switch" name="autoRefresh" aria-label="Automatic refresh">
+    </label>
+    <label class="sub">
+      <span><strong>Refresh frequency</strong></span>
+      <select name="refreshInterval" aria-label="Refresh frequency">
+        <option value="daily">Daily</option><option value="weekly">Weekly</option>
+      </select>
+    </label>
+    <label>
+      <span><strong>Playlist search</strong><small>Find a playlist in the release actions menu.</small></span>
+      <input type="checkbox" role="switch" name="playlistSearch" aria-label="Playlist search">
+    </label>
+    <label>
+      <span><strong>Podcasts</strong><small>Browse and manage new episodes from saved shows.</small></span>
+      <input type="checkbox" role="switch" name="podcasts" aria-label="Podcasts">
+    </label>
+    <label>
+      <span><strong>Playlist review</strong><small>Check your playlists for repeats and unavailable tracks.</small></span>
+      <input type="checkbox" role="switch" name="playlistReview" aria-label="Playlist review">
+    </label>
+    <label class="sub">
+      <span><strong>Possible versions</strong><small>Compare recordings already in the playlist.</small></span>
+      <input type="checkbox" role="switch" name="playlistVersions" aria-label="Possible versions">
+    </label>
+    <label class="sub">
+      <span><strong>Track replacement</strong><small>Allow confirmed swaps in owned playlists.</small></span>
+      <input type="checkbox" role="switch" name="playlistReplace" aria-label="Track replacement">
+    </label>
+    <label>
+      <span><strong>Release years</strong><small>Show the album year alongside tracks in lists.</small></span>
+      <input type="checkbox" role="switch" name="trackYears" aria-label="Release years">
+    </label>
+    <details class="navigation-settings">
+      <summary>Playback</summary>
+      <label>
+        <span><strong>Shuffle Up next</strong><small>Reorder upcoming tracks from the queue header.</small></span>
+        <input type="checkbox" role="switch" name="queueShuffle" aria-label="Shuffle Up next">
+      </label>
+      <label>
+        <span><strong>Volume normalisation</strong><small>Turn down louder tracks using YouTube Music’s loudness data.</small></span>
+        <input type="checkbox" role="switch" name="volumeLevel" aria-label="Volume normalisation">
+      </label>
+      <label>
+        <span><strong>Crossfade</strong><small>Overlap compatible tracks in Up next. Experimental.</small></span>
+        <input type="checkbox" role="switch" name="crossfade" aria-label="Crossfade">
+      </label>
+      <label class="sub">
+        <span><strong>Fade length</strong></span>
+        <select name="crossfadeSeconds" aria-label="Fade length">
+          <option value="2">2 s</option>
+          <option value="3">3 s</option>
+          <option value="4">4 s</option>
+          <option value="5">5 s</option>
+          <option value="6">6 s</option>
+          <option value="7">7 s</option>
+          <option value="8">8 s</option>
+          <option value="9">9 s</option>
+          <option value="10">10 s</option>
+          <option value="11">11 s</option>
+          <option value="12">12 s</option>
+        </select>
+      </label>
+    </details>
+    <details class="navigation-settings">
+      <summary>Player layout</summary>
+      <label>
+        <span><strong>Centre playback controls</strong><small>Put Play, Previous and Next in the middle.</small></span>
+        <input type="checkbox" role="switch" name="centrePlayback" aria-label="Centre playback controls">
+      </label>
+      <label>
+        <span><strong>Now playing position</strong><small>Move the artwork and track details together.</small></span>
+        <select name="nowPlayingPosition" aria-label="Now playing position">
+          <option value="default">Default</option><option value="left">Left</option><option value="right">Right</option>
+        </select>
+      </label>
+      <label>
+        <span><strong>Always show volume</strong><small>Keep the slider within reach.</small></span>
+        <input type="checkbox" role="switch" name="alwaysShowVolume" aria-label="Always show volume">
+      </label>
+    </details>
+    <details class="navigation-settings">
+      <summary>Artwork</summary>
+      <label>
+        <span><strong>Hide floating thumbnail</strong><small>Hide the bottom-right mini player while browsing.</small></span>
+        <input type="checkbox" role="switch" name="hideMiniPlayer" aria-label="Hide floating thumbnail">
+      </label>
+      <label>
+        <span><strong>Keep artwork still</strong><small>Prevent album cover zoom when you press Play.</small></span>
+        <input type="checkbox" role="switch" name="staticArtwork" aria-label="Keep artwork still">
+      </label>
+    </details>
+    <details class="navigation-settings">
+      <summary>Navigation</summary>
+      <label>
+        <span><strong>Hide Explore</strong></span>
+        <input type="checkbox" role="switch" name="hideExplore" aria-label="Hide Explore">
+      </label>
+      <label>
+        <span><strong>Hide Cast</strong><small>Hide the Cast button in the YouTube Music header.</small></span>
+        <input type="checkbox" role="switch" name="hideCast" aria-label="Hide Cast">
+      </label>
+      <label>
+        <span><strong>Hide Upgrade</strong></span>
+        <input type="checkbox" role="switch" name="hideUpgrade" aria-label="Hide Upgrade">
+      </label>
+    </details>
+  </fieldset>
+  <p role="status" hidden></p>
+</body>
+</html>
