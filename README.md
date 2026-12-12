@@ -24,13 +24,13 @@ Extract the latest release into the same folder you originally loaded. Replace m
 - **Alternative Home.** Turn on **Replace Home** in the extension popup. Browse playlists, music releases, podcasts and library tracks from the Home tab. Pin favourite playlists and play items directly from the page.
 - **Playback and layout.** Optional controls include shuffling loaded **Up next** tracks, volume normalisation, experimental crossfade, centred playback controls, artwork placement and an always-visible volume slider. Open the popup for display options, including **Hide Cast**, **Hide Explore** and **Hide Upgrade**.
 
-<img width="1920" height="1045" alt="Screenshot 2026-12-10 201518" src="https://github.com/user-attachments/assets/08c79045-f7d0-412b-b6e3-7272e7dd0408" />
 
-<img width="1920" height="1045" alt="Screenshot 2026-12-10 201451" src="https://github.com/user-attachments/assets/9d3e809c-58d0-4030-9990-b89648d0ba60" />
+<img width="1379" height="803" alt="Screenshot 2026-12-12 083226" src="https://github.com/user-attachments/assets/8fc92a98-04ca-4503-abdd-3cb830299176" />
+<img width="1379" height="803" alt="Screenshot 2026-12-12 083333" src="https://github.com/user-attachments/assets/84921de6-f218-4157-a648-084a4a5c2591" />
+<img width="1379" height="803" alt="Screenshot 2026-12-12 083257" src="https://github.com/user-attachments/assets/9333eb16-db56-4852-bcc6-9c48ed74ef2a" />
+<img width="1379" height="803" alt="Screenshot 2026-12-12 083240" src="https://github.com/user-attachments/assets/07c999d7-454f-44d9-925d-bfaeccfde8e1" />
 
-<img width="1920" height="1045" alt="Screenshot 2026-12-10 201526" src="https://github.com/user-attachments/assets/3386b1c7-c5df-47ee-995c-3cf9ccdc3098" />
 
-<img width="1920" height="1045" alt="Screenshot 2026-12-10 201540" src="https://github.com/user-attachments/assets/c2e26790-2c86-4c04-84db-34b03bbaf23b" />
 
 ## Privacy and compatibility
 
